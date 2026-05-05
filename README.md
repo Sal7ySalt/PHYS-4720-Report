@@ -8,11 +8,11 @@ The main goals of the project are:
 
 1. Study the three-qubit `[[3,1,1]]` MSD protocol for the exotic magic state
 
-   \[
+   $$
    |\psi\rangle = \cos(\theta/2)|0\rangle + \sin(\theta/2)|1\rangle,
    \qquad
    \theta = \arctan\sqrt{\frac{\sqrt{5}-1}{2}}.
-   \]
+   $$
 
 2. Provide numerical evidence that no one- or two-qubit stabilizer code can perform magic-state distillation, making the `[[3,1,1]]` code the smallest stabilizer-code candidate for MSD.
 
