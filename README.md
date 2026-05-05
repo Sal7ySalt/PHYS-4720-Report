@@ -9,7 +9,7 @@ The main goals of the project are:
 1. Study the three-qubit `[[3,1,1]]` MSD protocol for the exotic magic state
 
    $$
-   |\psi\rangle = \cos(frac{\theta}{2})|0\rangle + \sin(\frac{\theta}{2})|1\rangle,
+   |\psi\rangle = \cos(\tfrac{\theta}{2})|0\rangle + \sin(\tfrac{\theta}{2})|1\rangle,
    \qquad
    \theta = \arctan\sqrt{\frac{\sqrt{5}-1}{2}}.
    $$
