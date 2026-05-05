@@ -123,18 +123,22 @@ jupyter notebook
 
 ## Dependencies
 
-The main Python packages used across the notebooks are:
+The notebooks were written in Python and use the following main external packages:
 
 - `numpy`
-- `scipy`
-- `matplotlib`
 - `sympy`
 - `qiskit`
 - `qiskit-aer`
 - `scikit-learn`
-- `line_profiler`
-- `pickle`
-- `multiprocessing`
+- `matplotlib`
+- `scipy`
+
+For running the notebooks, you will also need a Jupyter environment, such as:
+
+- `jupyter`
+- `ipykernel`
+
+Some scripts and notebooks also use Python standard-library modules, including `os`, `copy`, `pickle`, `itertools`, `typing`, and `multiprocessing`. These do not need to be installed separately.
 
 Some notebooks may also import local helper files, such as `helpers.py` or `utils.py`. These should be kept in the same relative locations as in the original repository.
 
